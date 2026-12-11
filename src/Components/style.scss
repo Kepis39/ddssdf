@@ -1,0 +1,13 @@
+%base-style {
+    width: 99.2vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@mixin nav-style($width,$height){
+     width: 80vw;
+    height: 2vh;
+    display: flex;
+    justify-content: space-around;
+}

@@ -1,0 +1,16 @@
+@use '../Components/style.scss' as lm;
+header{
+   @extend %base-style;
+   height: 8vh;
+   .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     nav{
+    @include lm.nav-style(80vw, 2vh);
+   }
+   }
+  
+
+}
